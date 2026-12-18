@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# IDE
+.idea/
+.vscode/
+
+# Local environment / logs
+.env
+*.log
+
+# CST generated sidecars/results/cache
+*/Result/
+*/ModelCache/
+*/Temp/
+*/Model/3D/*.cache
+
+# Large CST projects are engineering data, not package source by default
+*.cst

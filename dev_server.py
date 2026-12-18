@@ -1,0 +1,1 @@
+from cst_mcp.server import mcp
